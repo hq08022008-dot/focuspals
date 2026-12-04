@@ -1,0 +1,6 @@
+{
+  "name": "FocusPals",
+  "description": "Real-time Pomodoro co-working and accountability platform with customizable focus timers, live virtual desks, session checklists, and weekly leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
